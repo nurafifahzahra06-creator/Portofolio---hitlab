@@ -1,0 +1,257 @@
+
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    background-color: #f5f7fa;
+    color: #263238;
+}
+
+/* HEADER */
+header {
+    background-color: #18283d;
+    color: white;
+    padding: 20px 10%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header a {
+    color: white;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: left;
+    gap: 20px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    font-size: small;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #70c1ff;
+}
+
+/* HERO SECTION */
+.hero {
+    padding: 8%;
+}
+.hero h1 {
+    text-align: center;
+}
+
+.hero p {
+    text-align: center;
+    margin-bottom: 4%;
+}
+
+.hero img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid  #18283d;
+    display: block;
+    margin: auto;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 100px 10%;
+}
+
+.about h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #18283d;
+}
+
+/* SKILLS */ 
+.skill {
+    padding: 100px 10%;
+}
+.skill h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+.skill table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+.skill thead {
+    background-color: #18283d;
+    color: white;
+    border: #18283d;
+}
+
+/* PROJECTS */
+.project {
+    padding: 100px 10%;
+}
+.project h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e0e5eb;
+    transition: 0.3s;
+}
+
+.project-card h3 {
+    margin-bottom: 12px;
+    color: #18283d;
+}
+
+.project-card p {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.project-card a {
+    display: inline-block;
+    background-color: #3975b9;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.project-card a:hover {
+    background-color: #18283d;
+}
+
+/* CONTACT FORM */
+.contact {
+    padding: 100px 30%;
+}
+.contact h2 {
+    font-size: 28px;
+}
+form {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+button {
+    background-color: #3975b9;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #18283d;
+}
+
+/* FOOTER */
+footer {
+    background-color: #18283d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .skill {
+        grid-template-columns: 1fr;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        padding: 40px 6%;
+    }
+
+}
